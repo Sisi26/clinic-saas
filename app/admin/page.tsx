@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "../../lib/supabase";
+import LogoutButton from "@/components/LogoutButton";
 
 interface Doctor {
   id: number;
@@ -366,6 +367,7 @@ export default function ClinicAdminDashboard() {
                 <div className={`text-[11px] ${mutedText}`}>لوحة إدارة العيادة</div>
               </div>
             </div>
+            <LogoutButton />
           </div>
 
           <div className="space-y-1">
