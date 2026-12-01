@@ -257,12 +257,6 @@ export default function ClinicPublicWebsite() {
             >
               احجز الآن
             </a>
-            <Link
-              href="/admin"
-              className="px-4 py-2.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-semibold transition"
-            >
-              بوابة الموظفين
-            </Link>
           </div>
         </div>
       </header>
@@ -396,7 +390,7 @@ export default function ClinicPublicWebsite() {
                 </div>
                 <a
                   href="#booking-section"
-                  className="inline-flex items-center gap-1 text-xs font-bold text-teal-700 group-hover:translate-x-[-4px] transition"
+                  className="text-xs font-bold text-teal-700 group-hover:translate-x-[-4px] transition inline-flex items-center gap-1"
                 >
                   احجز استشارة في القسم ←
                 </a>
